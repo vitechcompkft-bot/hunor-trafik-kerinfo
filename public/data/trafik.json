@@ -1,7 +1,8 @@
 {
-  "generated_at": "2026-11-30T21:00:03.017Z",
-  "utolso_napi": "2026-11-30",
+  "generated_at": "2026-12-01T21:00:03.435Z",
+  "utolso_napi": "2026-12-01",
   "napok": [
+    "2026-12-01",
     "2026-11-30",
     "2026-11-29",
     "2026-11-28",
@@ -61,10 +62,10 @@
     "2026-10-05",
     "2026-10-04",
     "2026-10-03",
-    "2026-10-02",
-    "2026-10-01"
+    "2026-10-02"
   ],
   "havi_kulcsok": [
+    "2026-12",
     "2026-11",
     "2026-10",
     "2026-09",
@@ -87,10 +88,245 @@
     "2025-04",
     "2025-03",
     "2025-02",
-    "2025-01",
-    "2024-12"
+    "2025-01"
   ],
   "napi": {
+    "2026-12-01": [
+      {
+        "bolt": "119",
+        "nev": "119",
+        "forgalom": 359944,
+        "vevoszam": 123,
+        "arres_ne": 0,
+        "arres_sz": 0,
+        "keszlet_br": 0,
+        "leertekeles": 0,
+        "leiras_br": 0,
+        "emozg_br": 0,
+        "arres_veszteseg": 0
+      },
+      {
+        "bolt": "550",
+        "nev": "550",
+        "forgalom": 313672,
+        "vevoszam": 62,
+        "arres_ne": 51888,
+        "arres_sz": 16.45,
+        "keszlet_br": 19555024,
+        "leertekeles": 0,
+        "leiras_br": 0,
+        "emozg_br": -9292,
+        "arres_veszteseg": -2.962330077278176
+      },
+      {
+        "bolt": "008",
+        "nev": "8",
+        "forgalom": 825417,
+        "vevoszam": 241,
+        "arres_ne": 136318,
+        "arres_sz": 16.86,
+        "keszlet_br": 81452565,
+        "leertekeles": 0,
+        "leiras_br": 0,
+        "emozg_br": 0,
+        "arres_veszteseg": 0
+      },
+      {
+        "bolt": "010",
+        "nev": "10",
+        "forgalom": 344461,
+        "vevoszam": 109,
+        "arres_ne": 64519,
+        "arres_sz": 19.04,
+        "keszlet_br": 22814441,
+        "leertekeles": 0,
+        "leiras_br": 0,
+        "emozg_br": 0,
+        "arres_veszteseg": 0
+      },
+      {
+        "bolt": "011",
+        "nev": "11",
+        "forgalom": 665032,
+        "vevoszam": 202,
+        "arres_ne": 112851,
+        "arres_sz": 16.62,
+        "keszlet_br": 45786712,
+        "leertekeles": 0,
+        "leiras_br": 0,
+        "emozg_br": 0,
+        "arres_veszteseg": 0
+      },
+      {
+        "bolt": "013",
+        "nev": "13",
+        "forgalom": 477108,
+        "vevoszam": 126,
+        "arres_ne": 74444,
+        "arres_sz": 15.31,
+        "keszlet_br": 17701591,
+        "leertekeles": 0,
+        "leiras_br": 0,
+        "emozg_br": 0,
+        "arres_veszteseg": 0
+      },
+      {
+        "bolt": "021",
+        "nev": "21",
+        "forgalom": 512683,
+        "vevoszam": 138,
+        "arres_ne": 93399,
+        "arres_sz": 17.75,
+        "keszlet_br": 31351041,
+        "leertekeles": 0,
+        "leiras_br": 0,
+        "emozg_br": -119,
+        "arres_veszteseg": -0.023211224089739663
+      },
+      {
+        "bolt": "026",
+        "nev": "26",
+        "forgalom": 217497,
+        "vevoszam": 69,
+        "arres_ne": 36923,
+        "arres_sz": 17.05,
+        "keszlet_br": 15272464,
+        "leertekeles": 0,
+        "leiras_br": 0,
+        "emozg_br": 0,
+        "arres_veszteseg": 0
+      },
+      {
+        "bolt": "030",
+        "nev": "30",
+        "forgalom": 475828,
+        "vevoszam": 117,
+        "arres_ne": 81656,
+        "arres_sz": 16.93,
+        "keszlet_br": 25863986,
+        "leertekeles": 0,
+        "leiras_br": 0,
+        "emozg_br": -27662,
+        "arres_veszteseg": -5.81344519448204
+      },
+      {
+        "bolt": "031",
+        "nev": "31",
+        "forgalom": 1285046,
+        "vevoszam": 297,
+        "arres_ne": 211287,
+        "arres_sz": 16.72,
+        "keszlet_br": 76276242,
+        "leertekeles": 0,
+        "leiras_br": 0,
+        "emozg_br": 0,
+        "arres_veszteseg": 0
+      },
+      {
+        "bolt": "032",
+        "nev": "32",
+        "forgalom": 145146,
+        "vevoszam": 35,
+        "arres_ne": 23313,
+        "arres_sz": 16.53,
+        "keszlet_br": 11283190,
+        "leertekeles": 0,
+        "leiras_br": 0,
+        "emozg_br": 0,
+        "arres_veszteseg": 0
+      },
+      {
+        "bolt": "040",
+        "nev": "40",
+        "forgalom": 146072,
+        "vevoszam": 42,
+        "arres_ne": 24564,
+        "arres_sz": 15.97,
+        "keszlet_br": 16791285,
+        "leertekeles": 0,
+        "leiras_br": 0,
+        "emozg_br": 0,
+        "arres_veszteseg": 0
+      },
+      {
+        "bolt": "047",
+        "nev": "47",
+        "forgalom": 1012613,
+        "vevoszam": 289,
+        "arres_ne": 162289,
+        "arres_sz": 16.22,
+        "keszlet_br": 44686207,
+        "leertekeles": 0,
+        "leiras_br": 0,
+        "emozg_br": 0,
+        "arres_veszteseg": 0
+      },
+      {
+        "bolt": "050",
+        "nev": "50",
+        "forgalom": 573436,
+        "vevoszam": 229,
+        "arres_ne": 100296,
+        "arres_sz": 17.77,
+        "keszlet_br": 29323603,
+        "leertekeles": 0,
+        "leiras_br": 0,
+        "emozg_br": 15980,
+        "arres_veszteseg": -2.7867102867626032
+      },
+      {
+        "bolt": "055",
+        "nev": "55",
+        "forgalom": 565235,
+        "vevoszam": 105,
+        "arres_ne": 87944,
+        "arres_sz": 15.47,
+        "keszlet_br": 23433926,
+        "leertekeles": 0,
+        "leiras_br": 0,
+        "emozg_br": -24157,
+        "arres_veszteseg": -4.2737976239970985
+      },
+      {
+        "bolt": "057",
+        "nev": "57",
+        "forgalom": 854241,
+        "vevoszam": 267,
+        "arres_ne": 144268,
+        "arres_sz": 16.69,
+        "keszlet_br": 71687715,
+        "leertekeles": 0,
+        "leiras_br": 0,
+        "emozg_br": 0,
+        "arres_veszteseg": 0
+      },
+      {
+        "bolt": "060",
+        "nev": "60",
+        "forgalom": 497732,
+        "vevoszam": 105,
+        "arres_ne": 83985,
+        "arres_sz": 17.16,
+        "keszlet_br": 26767932,
+        "leertekeles": 0,
+        "leiras_br": 0,
+        "emozg_br": 0,
+        "arres_veszteseg": 0
+      },
+      {
+        "bolt": "070",
+        "nev": "70",
+        "forgalom": 746801,
+        "vevoszam": 198,
+        "arres_ne": 118898,
+        "arres_sz": 15.83,
+        "keszlet_br": 31276332,
+        "leertekeles": 0,
+        "leiras_br": 0,
+        "emozg_br": -120974,
+        "arres_veszteseg": -16.198960633421756
+      }
+    ],
     "2026-11-30": [
       {
         "bolt": "119",
@@ -14250,245 +14486,281 @@
         "emozg_br": 0,
         "arres_veszteseg": 0
       }
-    ],
-    "2026-10-01": [
-      {
-        "bolt": "119",
-        "nev": "119",
-        "forgalom": 370937,
-        "vevoszam": 119,
-        "arres_ne": 0,
-        "arres_sz": 0,
-        "keszlet_br": 0,
-        "leertekeles": 0,
-        "leiras_br": 0,
-        "emozg_br": 0,
-        "arres_veszteseg": 0
-      },
-      {
-        "bolt": "550",
-        "nev": "550",
-        "forgalom": 254219,
-        "vevoszam": 82,
-        "arres_ne": 34412,
-        "arres_sz": 13.77,
-        "keszlet_br": 20138178,
-        "leertekeles": 0,
-        "leiras_br": 0,
-        "emozg_br": -12388,
-        "arres_veszteseg": -4.87296386186713
-      },
+    ]
+  },
+  "havi": {
+    "2026-12": [
       {
         "bolt": "008",
         "nev": "8",
-        "forgalom": 822099,
-        "vevoszam": 229,
-        "arres_ne": 101679,
-        "arres_sz": 12.74,
-        "keszlet_br": 74252923,
+        "forgalom": 825417,
+        "forgalom_bazis": 32483177,
+        "vevoszam": 241,
+        "vevoszam_bazis": 8837,
+        "keszlet": 81452565,
+        "keszlet_bazis": 69499216,
+        "arres": 135030,
+        "arres_szint": 16.86,
         "leertekeles": 0,
         "leiras_br": 0,
-        "emozg_br": 31780,
-        "arres_veszteseg": -3.865714469911775
+        "emozg_br": 0
       },
       {
         "bolt": "010",
         "nev": "10",
-        "forgalom": 441288,
-        "vevoszam": 150,
-        "arres_ne": 67183,
-        "arres_sz": 15.84,
-        "keszlet_br": 26426279,
+        "forgalom": 344461,
+        "forgalom_bazis": 8031200,
+        "vevoszam": 109,
+        "vevoszam_bazis": 2770,
+        "keszlet": 22814441,
+        "keszlet_bazis": 19112973,
+        "arres": 63363,
+        "arres_szint": 19.04,
         "leertekeles": 0,
         "leiras_br": 0,
-        "emozg_br": 10050,
-        "arres_veszteseg": -2.277424267145266
+        "emozg_br": 0
       },
       {
         "bolt": "011",
         "nev": "11",
-        "forgalom": 761575,
-        "vevoszam": 215,
-        "arres_ne": 89859,
-        "arres_sz": 12.03,
-        "keszlet_br": 45193961,
+        "forgalom": 665032,
+        "forgalom_bazis": 22761693,
+        "vevoszam": 202,
+        "vevoszam_bazis": 5755,
+        "keszlet": 45786712,
+        "keszlet_bazis": 33945811,
+        "arres": 108159,
+        "arres_szint": 16.62,
         "leertekeles": 0,
         "leiras_br": 0,
-        "emozg_br": 8340,
-        "arres_veszteseg": -1.0950989725240456
+        "emozg_br": 0
       },
       {
         "bolt": "013",
         "nev": "13",
-        "forgalom": 577156,
-        "vevoszam": 127,
-        "arres_ne": 69651,
-        "arres_sz": 12.1,
-        "keszlet_br": 21390838,
+        "forgalom": 477108,
+        "forgalom_bazis": 15832281,
+        "vevoszam": 126,
+        "vevoszam_bazis": 3536,
+        "keszlet": 17701591,
+        "keszlet_bazis": 16774560,
+        "arres": 71585,
+        "arres_szint": 15.31,
         "leertekeles": 0,
         "leiras_br": 0,
-        "emozg_br": -74791,
-        "arres_veszteseg": -12.958541538162994
+        "emozg_br": 0
       },
       {
         "bolt": "021",
         "nev": "21",
-        "forgalom": 623476,
-        "vevoszam": 164,
-        "arres_ne": 81227,
-        "arres_sz": 13.08,
-        "keszlet_br": 34485203,
+        "forgalom": 512683,
+        "forgalom_bazis": 17249899,
+        "vevoszam": 138,
+        "vevoszam_bazis": 4170,
+        "keszlet": 31351041,
+        "keszlet_bazis": 25379406,
+        "arres": 88580,
+        "arres_szint": 17.75,
         "leertekeles": 0,
         "leiras_br": 0,
-        "emozg_br": 1490,
-        "arres_veszteseg": -0.2389827355022487
+        "emozg_br": -119
       },
       {
         "bolt": "026",
         "nev": "26",
-        "forgalom": 274084,
-        "vevoszam": 66,
-        "arres_ne": 37595,
-        "arres_sz": 13.89,
-        "keszlet_br": 15157501,
+        "forgalom": 217497,
+        "forgalom_bazis": 7696242,
+        "vevoszam": 69,
+        "vevoszam_bazis": 1855,
+        "keszlet": 15272464,
+        "keszlet_bazis": 14457145,
+        "arres": 36580,
+        "arres_szint": 17.05,
         "leertekeles": 0,
         "leiras_br": 0,
-        "emozg_br": 7560,
-        "arres_veszteseg": -2.7582784839684185
+        "emozg_br": 0
       },
       {
         "bolt": "030",
         "nev": "30",
-        "forgalom": 318650,
-        "vevoszam": 135,
-        "arres_ne": 46846,
-        "arres_sz": 15.12,
-        "keszlet_br": 29470224,
+        "forgalom": 475828,
+        "forgalom_bazis": 10530657,
+        "vevoszam": 117,
+        "vevoszam_bazis": 3163,
+        "keszlet": 25863986,
+        "keszlet_bazis": 27711719,
+        "arres": 79646,
+        "arres_szint": 16.93,
         "leertekeles": 0,
         "leiras_br": 0,
-        "emozg_br": 11050,
-        "arres_veszteseg": -3.467754589675192
+        "emozg_br": -27662
       },
       {
         "bolt": "031",
         "nev": "31",
-        "forgalom": 1064340,
-        "vevoszam": 329,
-        "arres_ne": 133450,
-        "arres_sz": 13.03,
-        "keszlet_br": 74599083,
+        "forgalom": 1285046,
+        "forgalom_bazis": 38354515,
+        "vevoszam": 297,
+        "vevoszam_bazis": 9378,
+        "keszlet": 76276242,
+        "keszlet_bazis": 60689038,
+        "arres": 208009,
+        "arres_szint": 16.72,
         "leertekeles": 0,
         "leiras_br": 0,
-        "emozg_br": 395786,
-        "arres_veszteseg": -37.186049570625926
+        "emozg_br": 0
       },
       {
         "bolt": "032",
         "nev": "32",
-        "forgalom": 129481,
-        "vevoszam": 27,
-        "arres_ne": 16837,
-        "arres_sz": 13.06,
-        "keszlet_br": 13204681,
+        "forgalom": 145146,
+        "forgalom_bazis": 3413389,
+        "vevoszam": 35,
+        "vevoszam_bazis": 822,
+        "keszlet": 11283190,
+        "keszlet_bazis": 10713415,
+        "arres": 23883,
+        "arres_szint": 16.53,
         "leertekeles": 0,
         "leiras_br": 0,
-        "emozg_br": 7310,
-        "arres_veszteseg": -5.645615959098246
+        "emozg_br": 0
       },
       {
         "bolt": "040",
         "nev": "40",
-        "forgalom": 165188,
-        "vevoszam": 50,
-        "arres_ne": 20229,
-        "arres_sz": 12.48,
-        "keszlet_br": 14408440,
+        "forgalom": 146072,
+        "forgalom_bazis": 4641470,
+        "vevoszam": 42,
+        "vevoszam_bazis": 1133,
+        "keszlet": 16791285,
+        "keszlet_bazis": 13137660,
+        "arres": 23109,
+        "arres_szint": 15.97,
         "leertekeles": 0,
         "leiras_br": 0,
-        "emozg_br": 4040,
-        "arres_veszteseg": -2.4456982347386007
+        "emozg_br": 0
       },
       {
         "bolt": "047",
         "nev": "47",
-        "forgalom": 1131591,
-        "vevoszam": 348,
-        "arres_ne": 144168,
-        "arres_sz": 13.09,
-        "keszlet_br": 45487618,
+        "forgalom": 1012613,
+        "forgalom_bazis": 26333881,
+        "vevoszam": 289,
+        "vevoszam_bazis": 7661,
+        "keszlet": 44686207,
+        "keszlet_bazis": 42530839,
+        "arres": 161020,
+        "arres_szint": 16.22,
         "leertekeles": 0,
         "leiras_br": 0,
-        "emozg_br": 11480,
-        "arres_veszteseg": -1.0145008222935672
+        "emozg_br": 0
       },
       {
         "bolt": "050",
         "nev": "50",
-        "forgalom": 847131,
-        "vevoszam": 279,
-        "arres_ne": 117611,
-        "arres_sz": 14.4,
-        "keszlet_br": 28970648,
+        "forgalom": 573436,
+        "forgalom_bazis": 19434013,
+        "vevoszam": 229,
+        "vevoszam_bazis": 6342,
+        "keszlet": 29323603,
+        "keszlet_bazis": 24095720,
+        "arres": 98681,
+        "arres_szint": 17.77,
         "leertekeles": 0,
         "leiras_br": 0,
-        "emozg_br": 4480,
-        "arres_veszteseg": -0.5288438269877976
+        "emozg_br": 15980
       },
       {
         "bolt": "055",
         "nev": "55",
-        "forgalom": 520986,
-        "vevoszam": 123,
-        "arres_ne": 62089,
-        "arres_sz": 11.83,
-        "keszlet_br": 25941167,
+        "forgalom": 565235,
+        "forgalom_bazis": 14886477,
+        "vevoszam": 105,
+        "vevoszam_bazis": 3232,
+        "keszlet": 23433926,
+        "keszlet_bazis": 22684627,
+        "arres": 86493,
+        "arres_szint": 15.47,
         "leertekeles": 0,
         "leiras_br": 0,
-        "emozg_br": 8040,
-        "arres_veszteseg": -1.5432276491114925
+        "emozg_br": -24157
       },
       {
         "bolt": "057",
         "nev": "57",
-        "forgalom": 1030616,
-        "vevoszam": 281,
-        "arres_ne": 124812,
-        "arres_sz": 12.47,
-        "keszlet_br": 65758354,
+        "forgalom": 854241,
+        "forgalom_bazis": 30908391,
+        "vevoszam": 267,
+        "vevoszam_bazis": 7638,
+        "keszlet": 71687715,
+        "keszlet_bazis": 50467706,
+        "arres": 139481,
+        "arres_szint": 16.69,
         "leertekeles": 0,
         "leiras_br": 0,
-        "emozg_br": 30880,
-        "arres_veszteseg": -2.9962663106336405
+        "emozg_br": 0
       },
       {
         "bolt": "060",
         "nev": "60",
-        "forgalom": 473873,
-        "vevoszam": 119,
-        "arres_ne": 60586,
-        "arres_sz": 12.89,
-        "keszlet_br": 31181218,
+        "forgalom": 497732,
+        "forgalom_bazis": 13385653,
+        "vevoszam": 105,
+        "vevoszam_bazis": 2589,
+        "keszlet": 26767932,
+        "keszlet_bazis": 27652326,
+        "arres": 84614,
+        "arres_szint": 17.16,
         "leertekeles": 0,
         "leiras_br": 0,
-        "emozg_br": 8140,
-        "arres_veszteseg": -1.7177598217243861
+        "emozg_br": 0
       },
       {
         "bolt": "070",
         "nev": "70",
-        "forgalom": 756372,
+        "forgalom": 746801,
+        "forgalom_bazis": 26186466,
         "vevoszam": 198,
-        "arres_ne": 89636,
-        "arres_sz": 12.16,
-        "keszlet_br": 33603905,
+        "vevoszam_bazis": 5712,
+        "keszlet": 31276332,
+        "keszlet_bazis": 24858194,
+        "arres": 116069,
+        "arres_szint": 15.83,
         "leertekeles": 0,
         "leiras_br": 0,
-        "emozg_br": -88588,
-        "arres_veszteseg": -11.712226259036559
+        "emozg_br": -120974
+      },
+      {
+        "bolt": "550",
+        "nev": "550",
+        "forgalom": 313672,
+        "forgalom_bazis": 7377026,
+        "vevoszam": 62,
+        "vevoszam_bazis": 1737,
+        "keszlet": 19555024,
+        "keszlet_bazis": 18443966,
+        "arres": 50892,
+        "arres_szint": 16.45,
+        "leertekeles": 0,
+        "leiras_br": 0,
+        "emozg_br": -9292
+      },
+      {
+        "bolt": "119",
+        "nev": "119",
+        "forgalom": 359944,
+        "forgalom_bazis": 0,
+        "vevoszam": 123,
+        "vevoszam_bazis": 0,
+        "keszlet": 0,
+        "keszlet_bazis": 0,
+        "arres": 51605,
+        "arres_szint": 18.207929566821505,
+        "leertekeles": 0,
+        "leiras_br": 0,
+        "emozg_br": 0
       }
-    ]
-  },
-  "havi": {
+    ],
     "2026-11": [
       {
         "bolt": "008",
@@ -17555,7 +17827,7 @@
         "arres_szint": 12.449085093313196,
         "leertekeles": 0,
         "leiras_br": 0,
-        "emozg_br": 0
+        "emozg_br": 407069
       },
       {
         "bolt": "010",
@@ -17570,7 +17842,7 @@
         "arres_szint": 15.712118668983678,
         "leertekeles": 0,
         "leiras_br": 0,
-        "emozg_br": 0
+        "emozg_br": 11547
       },
       {
         "bolt": "011",
@@ -17585,7 +17857,7 @@
         "arres_szint": 12.212102387259774,
         "leertekeles": 0,
         "leiras_br": 0,
-        "emozg_br": 0
+        "emozg_br": 57520
       },
       {
         "bolt": "013",
@@ -17600,7 +17872,7 @@
         "arres_szint": 11.630714528853039,
         "leertekeles": 0,
         "leiras_br": 0,
-        "emozg_br": 0
+        "emozg_br": -13447
       },
       {
         "bolt": "021",
@@ -17615,7 +17887,7 @@
         "arres_szint": 12.438295378426254,
         "leertekeles": 0,
         "leiras_br": 0,
-        "emozg_br": 0
+        "emozg_br": 75877
       },
       {
         "bolt": "026",
@@ -17630,7 +17902,7 @@
         "arres_szint": 13.056889653435869,
         "leertekeles": 0,
         "leiras_br": 0,
-        "emozg_br": 0
+        "emozg_br": 34710
       },
       {
         "bolt": "030",
@@ -17645,7 +17917,7 @@
         "arres_szint": 13.701316532058335,
         "leertekeles": 0,
         "leiras_br": 0,
-        "emozg_br": 0
+        "emozg_br": 35360
       },
       {
         "bolt": "031",
@@ -17660,7 +17932,7 @@
         "arres_szint": 12.559973638385866,
         "leertekeles": 0,
         "leiras_br": 0,
-        "emozg_br": 0
+        "emozg_br": 456329
       },
       {
         "bolt": "032",
@@ -17675,7 +17947,7 @@
         "arres_szint": 13.28007802778228,
         "leertekeles": 0,
         "leiras_br": 0,
-        "emozg_br": 0
+        "emozg_br": 33869
       },
       {
         "bolt": "040",
@@ -17690,7 +17962,7 @@
         "arres_szint": 13.071844039905445,
         "leertekeles": 0,
         "leiras_br": 0,
-        "emozg_br": 0
+        "emozg_br": 61670
       },
       {
         "bolt": "047",
@@ -17705,7 +17977,7 @@
         "arres_szint": 12.82693240273322,
         "leertekeles": 0,
         "leiras_br": 0,
-        "emozg_br": 0
+        "emozg_br": 23410
       },
       {
         "bolt": "050",
@@ -17720,7 +17992,7 @@
         "arres_szint": 14.094256999158045,
         "leertekeles": 0,
         "leiras_br": 0,
-        "emozg_br": 0
+        "emozg_br": -253562
       },
       {
         "bolt": "055",
@@ -17735,7 +18007,7 @@
         "arres_szint": 11.876699607023568,
         "leertekeles": 0,
         "leiras_br": 0,
-        "emozg_br": 0
+        "emozg_br": 51258
       },
       {
         "bolt": "057",
@@ -17750,7 +18022,7 @@
         "arres_szint": 12.255965102697058,
         "leertekeles": 0,
         "leiras_br": 0,
-        "emozg_br": 0
+        "emozg_br": 128177
       },
       {
         "bolt": "060",
@@ -17765,7 +18037,7 @@
         "arres_szint": 12.037935821441879,
         "leertekeles": 0,
         "leiras_br": 0,
-        "emozg_br": 0
+        "emozg_br": 79736
       },
       {
         "bolt": "070",
@@ -17780,7 +18052,7 @@
         "arres_szint": 12.003083634856484,
         "leertekeles": 0,
         "leiras_br": 0,
-        "emozg_br": 0
+        "emozg_br": -9332
       },
       {
         "bolt": "119",
@@ -17810,7 +18082,7 @@
         "arres_szint": 13.259542432191566,
         "leertekeles": 0,
         "leiras_br": 0,
-        "emozg_br": 0
+        "emozg_br": 77621
       }
     ],
     "2025-11": [
@@ -20788,263 +21060,6 @@
         "leertekeles": 0,
         "leiras_br": 0,
         "emozg_br": 114312
-      }
-    ],
-    "2024-12": [
-      {
-        "bolt": "008",
-        "nev": "8",
-        "forgalom": 39491586,
-        "forgalom_bazis": 0,
-        "vevoszam": 11442,
-        "vevoszam_bazis": 0,
-        "keszlet": 0,
-        "keszlet_bazis": 0,
-        "arres": 0,
-        "arres_szint": 0,
-        "leertekeles": 0,
-        "leiras_br": 0,
-        "emozg_br": 0
-      },
-      {
-        "bolt": "010",
-        "nev": "10",
-        "forgalom": 7978108,
-        "forgalom_bazis": 0,
-        "vevoszam": 2763,
-        "vevoszam_bazis": 0,
-        "keszlet": 0,
-        "keszlet_bazis": 0,
-        "arres": 0,
-        "arres_szint": 0,
-        "leertekeles": 0,
-        "leiras_br": 0,
-        "emozg_br": 0
-      },
-      {
-        "bolt": "011",
-        "nev": "11",
-        "forgalom": 24116386,
-        "forgalom_bazis": 0,
-        "vevoszam": 6463,
-        "vevoszam_bazis": 0,
-        "keszlet": 0,
-        "keszlet_bazis": 0,
-        "arres": 0,
-        "arres_szint": 0,
-        "leertekeles": 0,
-        "leiras_br": 0,
-        "emozg_br": 0
-      },
-      {
-        "bolt": "013",
-        "nev": "13",
-        "forgalom": 15043500,
-        "forgalom_bazis": 0,
-        "vevoszam": 3701,
-        "vevoszam_bazis": 0,
-        "keszlet": 0,
-        "keszlet_bazis": 0,
-        "arres": 0,
-        "arres_szint": 0,
-        "leertekeles": 0,
-        "leiras_br": 0,
-        "emozg_br": 0
-      },
-      {
-        "bolt": "021",
-        "nev": "21",
-        "forgalom": 17247147,
-        "forgalom_bazis": 0,
-        "vevoszam": 4185,
-        "vevoszam_bazis": 0,
-        "keszlet": 0,
-        "keszlet_bazis": 0,
-        "arres": 0,
-        "arres_szint": 0,
-        "leertekeles": 0,
-        "leiras_br": 0,
-        "emozg_br": 0
-      },
-      {
-        "bolt": "026",
-        "nev": "26",
-        "forgalom": 7107720,
-        "forgalom_bazis": 0,
-        "vevoszam": 1953,
-        "vevoszam_bazis": 0,
-        "keszlet": 0,
-        "keszlet_bazis": 0,
-        "arres": 0,
-        "arres_szint": 0,
-        "leertekeles": 0,
-        "leiras_br": 0,
-        "emozg_br": 0
-      },
-      {
-        "bolt": "030",
-        "nev": "30",
-        "forgalom": 11278542,
-        "forgalom_bazis": 0,
-        "vevoszam": 3537,
-        "vevoszam_bazis": 0,
-        "keszlet": 0,
-        "keszlet_bazis": 0,
-        "arres": 0,
-        "arres_szint": 0,
-        "leertekeles": 0,
-        "leiras_br": 0,
-        "emozg_br": 0
-      },
-      {
-        "bolt": "031",
-        "nev": "31",
-        "forgalom": 39064765,
-        "forgalom_bazis": 0,
-        "vevoszam": 9412,
-        "vevoszam_bazis": 0,
-        "keszlet": 0,
-        "keszlet_bazis": 0,
-        "arres": 0,
-        "arres_szint": 0,
-        "leertekeles": 0,
-        "leiras_br": 0,
-        "emozg_br": 0
-      },
-      {
-        "bolt": "032",
-        "nev": "32",
-        "forgalom": 3827489,
-        "forgalom_bazis": 0,
-        "vevoszam": 1014,
-        "vevoszam_bazis": 0,
-        "keszlet": 0,
-        "keszlet_bazis": 0,
-        "arres": 0,
-        "arres_szint": 0,
-        "leertekeles": 0,
-        "leiras_br": 0,
-        "emozg_br": 0
-      },
-      {
-        "bolt": "040",
-        "nev": "40",
-        "forgalom": 4409980,
-        "forgalom_bazis": 0,
-        "vevoszam": 1188,
-        "vevoszam_bazis": 0,
-        "keszlet": 0,
-        "keszlet_bazis": 0,
-        "arres": 0,
-        "arres_szint": 0,
-        "leertekeles": 0,
-        "leiras_br": 0,
-        "emozg_br": 0
-      },
-      {
-        "bolt": "047",
-        "nev": "47",
-        "forgalom": 25030493,
-        "forgalom_bazis": 0,
-        "vevoszam": 7414,
-        "vevoszam_bazis": 0,
-        "keszlet": 0,
-        "keszlet_bazis": 0,
-        "arres": 0,
-        "arres_szint": 0,
-        "leertekeles": 0,
-        "leiras_br": 0,
-        "emozg_br": 0
-      },
-      {
-        "bolt": "050",
-        "nev": "50",
-        "forgalom": 18008831,
-        "forgalom_bazis": 0,
-        "vevoszam": 5574,
-        "vevoszam_bazis": 0,
-        "keszlet": 0,
-        "keszlet_bazis": 0,
-        "arres": 0,
-        "arres_szint": 0,
-        "leertekeles": 0,
-        "leiras_br": 0,
-        "emozg_br": 0
-      },
-      {
-        "bolt": "055",
-        "nev": "55",
-        "forgalom": 13101995,
-        "forgalom_bazis": 0,
-        "vevoszam": 3262,
-        "vevoszam_bazis": 0,
-        "keszlet": 0,
-        "keszlet_bazis": 0,
-        "arres": 0,
-        "arres_szint": 0,
-        "leertekeles": 0,
-        "leiras_br": 0,
-        "emozg_br": 0
-      },
-      {
-        "bolt": "057",
-        "nev": "57",
-        "forgalom": 31182562,
-        "forgalom_bazis": 0,
-        "vevoszam": 7985,
-        "vevoszam_bazis": 0,
-        "keszlet": 0,
-        "keszlet_bazis": 0,
-        "arres": 0,
-        "arres_szint": 0,
-        "leertekeles": 0,
-        "leiras_br": 0,
-        "emozg_br": 0
-      },
-      {
-        "bolt": "060",
-        "nev": "60",
-        "forgalom": 12813701,
-        "forgalom_bazis": 0,
-        "vevoszam": 2777,
-        "vevoszam_bazis": 0,
-        "keszlet": 0,
-        "keszlet_bazis": 0,
-        "arres": 0,
-        "arres_szint": 0,
-        "leertekeles": 0,
-        "leiras_br": 0,
-        "emozg_br": 0
-      },
-      {
-        "bolt": "070",
-        "nev": "70",
-        "forgalom": 25166822,
-        "forgalom_bazis": 0,
-        "vevoszam": 6067,
-        "vevoszam_bazis": 0,
-        "keszlet": 0,
-        "keszlet_bazis": 0,
-        "arres": 0,
-        "arres_szint": 0,
-        "leertekeles": 0,
-        "leiras_br": 0,
-        "emozg_br": 0
-      },
-      {
-        "bolt": "550",
-        "nev": "550",
-        "forgalom": 7992131,
-        "forgalom_bazis": 0,
-        "vevoszam": 2098,
-        "vevoszam_bazis": 0,
-        "keszlet": 0,
-        "keszlet_bazis": 0,
-        "arres": 0,
-        "arres_szint": 0,
-        "leertekeles": 0,
-        "leiras_br": 0,
-        "emozg_br": 0
       }
     ]
   },
